@@ -24,11 +24,6 @@ A powerful visual Retrieval-Augmented Generation (RAG) system that utilizes Cohe
 
 Follow these steps to set up and run the application:
 
-1.  **Clone and Navigate to Directory** :
-    ```bash
-    git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-    cd awesome-llm-apps/rag_tutorials/vision_rag
-    ```
 
 2.  **Install Dependencies**:
     ```bash

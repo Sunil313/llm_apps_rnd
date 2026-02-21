@@ -143,10 +143,3 @@ We welcome contributions! To add a new skill:
 3. Ensure SKILL.md has proper YAML frontmatter
 4. Include clear instructions and examples
 5. Submit a pull request
-
-## Resources
-
-- [Agent Skills Specification](https://agentskills.io/specification)
-- [Agent Skills Documentation](https://agentskills.io)
-- [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Official examples
-- [Anthropic Skills](https://github.com/anthropics/skills) - More examples

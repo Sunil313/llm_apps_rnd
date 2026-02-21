@@ -52,18 +52,12 @@ A RAG Agentic system built with the new Gemini 2.0 Flash Thinking model and gemi
 
 ## How to Run
 
-1. Clone the repository:
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd rag_tutorials/gemini_agentic_rag
-```
-
-2. Install dependencies:
+Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Run the application:
+ Run the application:
 ```bash
 streamlit run agentic_rag_gemini.py
 ```

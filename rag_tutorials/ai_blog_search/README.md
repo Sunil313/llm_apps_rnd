@@ -3,11 +3,7 @@
 ## Overview
 AI Blog Search is an Agentic RAG application designed to enhance information retrieval from AI-related blog posts. This system leverages LangChain, LangGraph, and Google's Gemini model to fetch, process, and analyze blog content, providing users with accurate and contextually relevant answers.
 
-## LangGraph Workflow
-![LangGraph-Workflow](https://github.com/user-attachments/assets/07d8a6b5-f1ef-4b7e-b47a-4f14a192bd8a)
 
-## Demo
-https://github.com/user-attachments/assets/cee07380-d3dc-45f4-ad26-7d944ba9c32b
 
 ## Features
 - **Document Retrieval:** Uses Qdrant as a vector database to store and retrieve blog content based on embeddings.

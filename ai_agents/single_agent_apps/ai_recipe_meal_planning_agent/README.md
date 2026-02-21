@@ -33,14 +33,7 @@ An intelligent meal planning agent built with Agno that helps you discover recip
 
 ### How to get Started?
 
-1. Clone the GitHub repository
-
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd advanced_ai_agents/single_agent_apps/ai_recipe_meal_planning_agent
-```
-
-2. Install the required dependencies:
+1. Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -144,21 +137,3 @@ Edit the `meal_categories` in `create_weekly_meal_plan()` to match your preferen
 - Clear browser cache if experiencing persistent issues
 - Restart the application to reset conversation history
 
-## Contributing
-
-Feel free to contribute by:
-- Adding new recipe sources or APIs
-- Improving nutrition analysis algorithms
-- Enhancing cost estimation accuracy
-- Adding new meal planning features
-
-## License
-
-This project is open source. Please check the main repository for license details.
-
-## Support
-
-For issues and questions:
-- Check the troubleshooting section above
-- Review the Agno documentation
-- Open an issue in the main repository

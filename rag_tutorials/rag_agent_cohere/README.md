@@ -46,13 +46,7 @@ A RAG Agentic system built with Cohere's new model Command-r7b-12-2024, Qdrant f
 
 ## How to Run
 
-1. Clone the repository:
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd rag_tutorials/rag_agent_cohere
-```
-
-2. Install dependencies:
+Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```

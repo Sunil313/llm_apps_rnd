@@ -1,14 +1,6 @@
 # 🦉 Beifong: Your Junk-Free, Personalized Information and Podcasts
 
-![image](https://github.com/user-attachments/assets/b2f24f12-6f80-46fa-aa31-ee42e17765b1)
 
-Beifong manages your trusted articles and social media platform sources. It generates podcasts from the content you trust and curate. It handles the complete pipeline, from data collection and analysis to the production of scripts and visuals.
-
-▶️ [Watch demo video HD](https://www.canva.com/design/DAGoUfv8ICM/Oj-vJ19AvZYDa2SwJrCWKw/watch?utm_content=D[…]hare&utm_medium=link2&utm_source=uniquelinks&utlId=h2508379667)
-
-▶️ [Watch the demo on YouTube](https://youtu.be/dB8FZY3x9EY)
-
-🔗 [Blog](https://arun477.github.io/posts/beifong_podcast_generator/)
 
 ## Table of Contents
 
@@ -615,30 +607,4 @@ Coming Soon!
 
 ✅ Authentication layer
 
-## Troubleshooting
 
-### Kokoro Library Installation Issues
-
-If your installation fails due to the Kokoro library, you can skip installing this library and only install it when needed as a TTS engine. Kokoro is optional and only required if you want to use it for text-to-speech generation.
-
-For more information about Kokoro, check the reference: https://github.com/hexgrad/kokoro
-
-### Browseruse Installation Issues
-
-If your installation fails due to browseruse, make sure the Playwright version is properly installed. Browser automation features depend on Playwright being correctly set up.
-
-For more reference and troubleshooting: https://github.com/browser-use/browser-use
-
-### FAISS Library Installation Issues
-
-If the FAISS library installation fails, you can safely ignore this error and skip installing FAISS. This library is only required if you want to use the semantic search feature. If you don't need semantic search functionality, you can safely ignore the FAISS installation failure.
-
-For reference: https://github.com/facebookresearch/faiss
-
-### Browser-Based Data Collection Issues
-
-Some of the data collection features rely on browser automation, which sometimes won't work properly in server environments. While Beifong will still function, some browser dependent features may not work in server environments without proper browser setup.
-
-## Updates
-
-🚀 **[Repo](https://github.com/arun477/beifong)**

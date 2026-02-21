@@ -70,17 +70,6 @@ python main.py
 Enter your query: <YOUR TASK>
 ```
 
----
-
-## 🎥 Demos
-
-**PROMPT:** Write a short note about LLMs and save to the desktop
-
-<https://github.com/user-attachments/assets/0faa5179-73c1-4547-b9e6-2875496b12a0>
-
-**PROMPT:** Change from Dark mode to Light mode
-
-<https://github.com/user-attachments/assets/47bdd166-1261-4155-8890-1b2189c0a3fd>
 
 ## Vision
 
@@ -108,34 +97,8 @@ Talk to your computer. Watch it get things done.
 * [ ] **Polish command interface** : make it easier to write, speak, or type commands through a simplified UX layer.
 * [ ] **Better error handling & recovery** : ensure graceful handling of edge cases and unclear instructions.
 
-### 🧪 Evaluation
 
-* [ ] **LLM evaluation benchmarks** — track performance across different models and benchmarks.
-
-## ⚠️ Caution
 
 Agent interacts directly with your Windows OS at GUI layer to perform actions. While the agent is designed to act intelligently and safely, it can make mistakes that might bring undesired system behaviour or cause unintended changes. Try to run the agent in a sandbox envirnoment.
 
-## 🪪 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please check the [CONTRIBUTING](CONTRIBUTING) file for setup and development workflow.
-
-Made with ❤️ by [Jeomon George](https://github.com/Jeomon)
-
----
-
-## Citation
-
-```bibtex
-@software{
-  author       = {George, Jeomon},
-  title        = {Windows-Use: Enable AI to control Windows OS},
-  year         = {2025},
-  publisher    = {GitHub},
-  url={https://github.com/CursorTouch/Windows-Use}
-}
-```

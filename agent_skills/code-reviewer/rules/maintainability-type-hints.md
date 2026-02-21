@@ -86,8 +86,3 @@ function processOrder(
   return order.total;
 }
 ```
-
-## References
-
-- [Python Type Hints](https://docs.python.org/3/library/typing.html)
-- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)

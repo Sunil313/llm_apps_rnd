@@ -54,32 +54,25 @@ User Goal
 
 ### How to get Started?
 
-1. Clone the GitHub repository
-
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd advanced_ai_agents/single_agent_apps/research_agent_gemini_interaction_api
-```
-
-2. Install the required dependencies:
+ Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Get your Google API Key
+ Get your Google API Key
 
 - Sign up for a [Google AI Studio account](https://ai.google.dev/) and obtain your API key.
 
-4. Run the Streamlit App
+ Run the Streamlit App
 
 ```bash
 streamlit run research_planner_executor_agent.py
 ```
 
-5. Open your browser at `http://localhost:8501`
+ Open your browser at `http://localhost:8501`
 
-6. Enter your Google API key in the sidebar and start researching!
+ Enter your Google API key in the sidebar and start researching!
 
 ## 📝 Example Research Goals
 
@@ -100,7 +93,3 @@ streamlit run research_planner_executor_agent.py
 - [Gemini Interactions API Docs](https://ai.google.dev/gemini-api/docs/interactions)
 - [Gemini Models](https://ai.google.dev/gemini-api/docs/models)
 - [Google AI Studio](https://ai.google.dev/)
-
-## 📄 License
-
-Part of the [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) collection.

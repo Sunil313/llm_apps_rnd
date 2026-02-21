@@ -7,23 +7,16 @@ This project demonstrates how to build a ChatGPT clone using the Llama-3 model r
 - Provides a chat-like interface for seamless interaction
 
 ### How to get Started?
-
-1. Clone the GitHub repository
-
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd awesome-llm-apps/advanced_tools_frameworks/local_chatgpt_clone
-```
-2. Install the required dependencies:
+ Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
-3. Download and install the [LM Studio desktop app](https://lmstudio.ai/). Download the Llama-3 instruct model.
+Download and install the [LM Studio desktop app](https://lmstudio.ai/). Download the Llama-3 instruct model.
 
-4. Expose the Llama-3 model as an OpenAI API by starting the server in LM Studio. Watch this [video walkthrough](https://x.com/Saboo_Shubham_/status/1783715814790549683).
+Expose the Llama-3 model as an OpenAI API by starting the server in LM Studio. Watch this [video walkthrough](https://x.com/Saboo_Shubham_/status/1783715814790549683).
 
-5. Run the Streamlit App
+ Run the Streamlit App
 ```bash
 streamlit run chatgpt_clone_llama3.py
 ```

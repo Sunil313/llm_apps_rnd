@@ -36,12 +36,8 @@ API keys required:
 
 ## How to Run
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd ai_agent_tutorials/ai_meme_generator_browseruse
-   ```
-2. **Install the dependencies**:
+
+ **Install the dependencies**:
     ```bash
     pip install -r requirements.txt
     ```
@@ -49,7 +45,7 @@ API keys required:
     ```bash
     python -m playwright install --with-deps
     ```
-3. **Run the Streamlit app**:
+**Run the Streamlit app**:
     ```bash
     streamlit run ai_meme_generator_agent.py
 

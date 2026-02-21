@@ -166,10 +166,6 @@ openai_config = OpenAILLMConfig(
 # Initialize the language model
 llm = OpenAILLM(config=openai_config)
 
-# Generate a response from the LLM
-response = llm.generate(prompt="What is Agentic Workflow?")
-```
-> 📖 More details on supported models and config options: [LLM module guide](./docs/modules/llm.md).
 
 
 ## Automatic WorkFlow Generation 
@@ -201,13 +197,8 @@ You can also:
 - 📊 Visualise the workflow: `workflow_graph.display()`
 - 💾 Save/load workflows: `save_module()` / `from_file()`
 
-> 📂 For a complete working example, check out the [`workflow_demo.py`](https://github.com/EvoAgentX/EvoAgentX/blob/main/examples/workflow_demo.py)
 
 
-## Demo Video
-
-
-[![Watch on YouTube](https://img.shields.io/badge/-Watch%20on%20YouTube-red?logo=youtube&labelColor=grey)](https://www.youtube.com/watch?v=Wu0ZydYDqgg)
 
 <div align="center">
   <video src="https://github.com/user-attachments/assets/8f65d1af-9398-40c3-a625-4f493e13e5a5.mp4" autoplay loop muted playsinline width="600">
@@ -273,72 +264,3 @@ We apply EvoAgentX to optimize their prompts. The performance of the optimized a
     </td>
   </tr>
 </table>
-
-> Full Optimization Reports: [Open Deep Research](https://github.com/eax6/smolagents) and [OWL](https://github.com/TedSIWEILIU/owl).  
-
-## Tutorial and Use Cases
-
-> 💡 **New to EvoAgentX?** Start with the [Quickstart Guide](./docs/quickstart.md) for a step-by-step introduction.
-
-
-Explore how to effectively use EvoAgentX with the following resources:
-
-| Cookbook | Description |
-|:---|:---|
-| **[Build Your First Agent](./docs/tutorial/first_agent.md)** | Quickly create and manage agents with multi-action capabilities. |
-| **[Build Your First Workflow](./docs/tutorial/first_workflow.md)** | Learn to build collaborative workflows with multiple agents. |
-| **[Automatic Workflow Generation](./docs/quickstart.md#automatic-workflow-generation-and-execution)** | Automatically generate workflows from natural language goals. |
-| **[Benchmark and Evaluation Tutorial](./docs/tutorial/benchmark_and_evaluation.md)** | Evaluate agent performance using benchmark datasets. |
-| **[TextGrad Optimizer Tutorial](./docs/tutorial/textgrad_optimizer.md)** | Automatically optimise the prompts within multi-agent workflow with TextGrad. |
-| **[AFlow Optimizer Tutorial](./docs/tutorial/aflow_optimizer.md)** | Automatically optimise both the prompts and structure of multi-agent workflow with AFlow. |
-<!-- | **[SEW Optimizer Tutorial](./docs/tutorial/sew_optimizer.md)** | Create SEW (Self-Evolving Workflows) to enhance agent systems. | -->
-
-🛠️ Follow the tutorials to build and optimize your EvoAgentX workflows.
-
-🚀 We're actively working on expanding our library of use cases and optimization strategies. **More coming soon — stay tuned!**
-
-## 🎯 Roadmap
-- [ ] **Modularize Evolution Algorithms**: Abstract optimization algorithms into plug-and-play modules that can be easily integrated into custom workflows. 
-- [ ] **Develop Task Templates and Agent Modules**: Build reusable templates for typical tasks and standardized agent components to streamline application development.
-- [ ] **Integrate Self-Evolving Agent Algorithms**: Incorporate more recent and advanced agent self-evolution across multiple dimensions, including prompt tuning, workflow structures, and memory modules. 
-- [ ] **Enable Visual Workflow Editing Interface**: Provide a visual interface for workflow structure display and editing to improve usability and debugging. 
-
-
-
-## 🙋 Support
-
-### Join the Community
-
-📢 Stay connected and be part of the **EvoAgentX** journey!  
-🚩 Join our community to get the latest updates, share your ideas, and collaborate with AI enthusiasts worldwide.
-
-- [Discord](https://discord.gg/SUEkfTYn) — Chat, discuss, and collaborate in real-time.
-- [X (formerly Twitter)](https://x.com/EvoAgentX) — Follow us for news, updates, and insights.
-- [WeChat](https://github.com/EvoAgentX/EvoAgentX/blob/main/assets/wechat_info.md) — Connect with our Chinese community.
-
-### Contact Information
-
-If you have any questions or feedback about this project, please feel free to contact us. We highly appreciate your suggestions!
-
-- **Email:** evoagentx.ai@gmail.com
-
-We will respond to all questions within 2-3 business days.
-
-## 🙌 Contributing to EvoAgentX
-Thanks go to these awesome contributors
-
-<a href="https://github.com/EvoAgentX/EvoAgentX/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=EvoAgentX/EvoAgentX" />
-</a>
-
-We appreciate your interest in contributing to our open-source initiative. We provide a document of [contributing guidelines](https://github.com/EvoAgentX/EvoAgentX/blob/main/CONTRIBUTING.md) which outlines the steps for contributing to EvoAgentX. Please refer to this guide to ensure smooth collaboration and successful contributions. 🤝🚀
-
-[![Star History Chart](https://api.star-history.com/svg?repos=EvoAgentX/EvoAgentX&type=Date)](https://www.star-history.com/#EvoAgentX/EvoAgentX&Date)
-
-
-## 📚 Acknowledgements 
-This project builds upon several outstanding open-source projects: [AFlow](https://github.com/FoundationAgents/MetaGPT/tree/main/metagpt/ext/aflow), [TextGrad](https://github.com/zou-group/textgrad), [DSPy](https://github.com/stanfordnlp/dspy), [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench), and more. We would like to thank the developers and maintainers of these frameworks for their valuable contributions to the open-source community.
-
-## 📄 License
-
-Source code in this repository is made available under the [MIT License](./LICENSE).

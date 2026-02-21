@@ -53,5 +53,3 @@ Provide SQL queries and pandas code with:
 - Interpretation of findings
 
 ---
-
-*Created for data analysis and SQL/pandas workflows*

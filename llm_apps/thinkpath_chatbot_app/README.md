@@ -11,11 +11,6 @@
 
 ThinkPath AI revolutionizes how you interact with language models by introducing **guided thinking paths** - letting you control exactly how deep the AI goes into any topic, step by step.
 
-![ThinkPath AI Demo](demo.gif)
-<video width="100%" controls>
-  <source src="https://github.com/Ahmed-G-ElTaher/ThinkPath-Chatbot/blob/main/github%20thinkpath%20video.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
 
 
 ## 🎯 **The Problem We Solve**
@@ -249,9 +244,3 @@ We welcome contributions! Here's how you can help:
 
 
 ---
-
-**Built with ❤️ for strategic thinkers who value precision, privacy, and control.**
-
-*Stop over-generating. Start thinking strategically with ThinkPath AI.*
-
-**Developed in collaboration with Claude AI** - demonstrating that the future of software development lies in thoughtful human-AI partnership, where AI amplifies human creativity and strategic thinking rather than replacing it. 🤖🤝👨‍💻

@@ -107,13 +107,6 @@ Navigate to the **frontend** folder and run the following command:
 streamlit run Home.py
 ```
 
-## Team Information
-- **Team Lead**: https://github.com/aminajavaid30 - Agentic System Designer and Developer
-- **Team Members**: https://github.com/aminajavaid30 - Individual Project
-- **Background/Experience**: Data Scientist with a background in Software Engineering and Web Development. Experienced in building AI products and agentic workflows.
-
-## Demo Video Link
-https://youtu.be/Sb0JPUpJTGQ
 
 ## Folder Structure
 ```sh
@@ -140,21 +133,3 @@ LICENSE
 README.md
 requirements.txt
 ```
-
-## Additional Notes
-- This project has been designed to utilize the capabilities of **Agno** as an AI agent development platform. It depicts the potential of Agno as a team of collaborative agents working together seamlessly in order to address a real-world challenge - analyzing speech presentations by users and providing them with comprehensive evaluation and feedback to improve their public speaking skills. Each individual agent has a clear cut goal to follow and together they coordinate as a team to solve a complex multimodal problem.
-
-- This project has a huge potential for further enhancements. It could be a starting point for a more comprehensive and useful agentic systsem. Some of the proposed additional functionalities could be:
-  1. Incorporating real-time video recording and conversational capabilities through different role scenarios.
-  2. Playing back the user speech through an AI avatar to help users learn and understand best speaking practices.
-  3. Keeping a record of user sessions.
-  4. Including a performance dashboard to track user performance over time.
-
-   Each of these additional functionalities could be added by implementing specific goal-oriented agents in the system.
-
-## Limitations
-- **Together API** with **meta-llama/Llama-3.3-70B-Instruct-Turbo-Free** as LLM has a small token limit, therefore, it works with small video clips (15-30 seconds).
-- Use other LLM options for longer video clips. Don't forget to add their API keys in the *.env* file. 
-
-## Acknowledgements
-Built for the **#GlobalAgentHackathonMay2025** using Agno, Streamlit, Together API, and FastAPI.

@@ -217,9 +217,3 @@ clean = bleach.clean(
 - [ ] **Validate input on server** (defense-in-depth)
 - [ ] **Use HTTPOnly cookies** (prevents JavaScript access)
 - [ ] **Encode output** for correct context (HTML, JS, URL, CSS)
-
-## References
-
-- [OWASP XSS Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
-- [DOMPurify Documentation](https://github.com/cure53/DOMPurify)
-- [Content Security Policy (CSP)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP)

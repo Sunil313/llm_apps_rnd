@@ -9,13 +9,8 @@ This Streamlit app is an AI-powered journalist agent that generates high-quality
 
 ### How to get Started?
 
-1. Clone the GitHub repository
 
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd advanced_ai_agents/single_agent_apps/ai_journalist_agent
-```
-2. Install the required dependencies:
+1. Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -33,10 +28,4 @@ pip install -r requirements.txt
 streamlit run journalist_agent.py
 ```
 
-### How it Works?
-
-The AI Journalist Agent utilizes three main components:
-- Searcher: Responsible for generating search terms based on the given topic and searching the web for relevant URLs using the SerpAPI.
-- Writer: Retrieves the text from the provided URLs using the NewspaperToolkit and writes a high-quality article based on the extracted information.
-- Editor: Coordinates the workflow between the Searcher and Writer, and performs final editing and refinement of the generated article.
 

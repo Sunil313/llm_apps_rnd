@@ -1,7 +1,6 @@
 # 🎧 Self-Guided AI Audio Tour Agent
 
-### 🎓 FREE Step-by-Step Tutorial 
-**👉 [Click here to follow our complete step-by-step tutorial](https://www.theunwindai.com/p/build-a-self-guided-ai-audio-tour-agent) and learn how to build this from scratch with detailed code walkthroughs, explanations, and best practices.**
+
 
 A conversational voice agent system that generates immersive, self-guided audio tours based on the user’s **location**, **areas of interest**, and **tour duration**. Built on a multi-agent architecture using OpenAI Agents SDK, real-time information retrieval, and expressive TTS for natural speech output.
 
@@ -50,22 +49,17 @@ A conversational voice agent system that generates immersive, self-guided audio 
 
 ### How to get Started?
 
-1. Clone the GitHub repository
 
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd ai_agent_tutorials/ai_audio_tour_agent
-```
-2. Install the required dependencies:
+ Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
-3. Get your OpenAI API Key
+ Get your OpenAI API Key
 
 - Sign up for an [OpenAI account](https://platform.openai.com/) (or the LLM provider of your choice) and obtain your API key.
 
-4. Run the Streamlit App
+ Run the Streamlit App
 ```bash
 streamlit run ai_audio_tour_agent.py
 ```

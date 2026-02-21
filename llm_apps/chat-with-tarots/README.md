@@ -45,14 +45,9 @@ Step into the world where AI meets intuition with The Magician IA Reader!
   
 ### Steps
 
-1. **Clone the Repository**
 
-   ```bash
-   git clone https://github.com/maurizioorani/TheMagician-IA-Reader.git
-   cd TheMagician-IA-Reader
-   ```
 
-2. **Set Up a Virtual Environment (Recommended)**
+ **Set Up a Virtual Environment (Recommended)**
 
 ```bash
 # On Unix/macOS:

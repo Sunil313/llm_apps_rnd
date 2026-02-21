@@ -175,8 +175,3 @@ All actions are logged with full context:
 - Implement human-in-the-loop approval workflows
 - Connect to external policy management systems
 - Add real-time monitoring and alerting
-
-## Related Projects
-
-- [LangChain](https://github.com/langchain-ai/langchain) - LLM application framework
-- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Input/output validation for LLMs

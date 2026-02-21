@@ -46,28 +46,20 @@ This RAG Application demonstrates how to build a powerful Retrieval-Augmented Ge
 - Agno v2.0 installed
 
 ### Installation
-
-1. Clone the GitHub repository
-
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd rag_tutorials/qwen_local_rag
-```
-
-2. Install the required dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Pull the required models using Ollama:
+ Pull the required models using Ollama:
 
 ```bash
 ollama pull qwen3:1.7b # Or any other model you want to use
 ollama pull snowflake-arctic-embed # For embeddings
 ```
 
-4. Run Qdrant locally through Docker:
+ Run Qdrant locally through Docker:
 
 ```bash
 docker pull qdrant/qdrant
@@ -77,11 +69,11 @@ docker run -p 6333:6333 -p 6334:6334 \
     qdrant/qdrant
 ```
 
-5. Get your API keys (optional):
+ Get your API keys (optional):
 
    - Exa API key (for web search fallback capability)
    
-6. Run the application:
+ Run the application:
 
 ```bash
 streamlit run qwen_local_rag_agent.py

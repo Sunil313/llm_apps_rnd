@@ -1,6 +1,5 @@
 # 🌐 Browser MCP Agent
 
-https://github.com/user-attachments/assets/a01e09fa-131b-479a-8df3-2d1a61fd80f3
 
 A Streamlit application that allows you to browse and interact with websites using natural language commands through the Model Context Protocol (MCP) and [MCP-Agent](https://github.com/lastmile-ai/mcp-agent) with Playwright integration.
 
@@ -25,25 +24,20 @@ A Streamlit application that allows you to browse and interact with websites usi
 
 ### Installation
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd mcp_ai_agents/browser_mcp_agent
-   ```
 
-2. Install the required Python packages:
+ Install the required Python packages:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Verify Node.js and npm are installed:
+ Verify Node.js and npm are installed:
    ```bash
    node --version
    npm --version
    ```
    Both commands should return version numbers. If they don't, please install Node.js.
 
-4. Set up your API keys:
+Set up your API keys:
    - Set OpenAI API Key as an environment variable:
      ```bash
      export OPENAI_API_KEY=your-openai-api-key

@@ -27,26 +27,16 @@ An Agno agentic system that provides expert software architecture analysis and r
 
 ## How to Run
 
-1. **Setup Environment**
-   ```bash
-   # Clone the repository
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd advanced_ai_agents/single_agent_apps/ai_system_architect_r1
-   
-   # Install dependencies
-   pip install -r requirements.txt
-   ```
-
-2. **Configure API Keys**
+ **Configure API Keys**
    - Get DeepSeek API key from DeepSeek platform
    - Get Anthropic API key from [Anthropic Platform](https://www.anthropic.com)
 
-3. **Run the Application**
+ **Run the Application**
    ```bash
    streamlit run ai_system_architect_r1.py
    ```
 
-4. **Use the Interface**
+ **Use the Interface**
    - Enter API credentials in sidebar
    - Structure your prompt with:
      - Project Context

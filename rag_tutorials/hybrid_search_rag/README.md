@@ -35,23 +35,18 @@ You'll need the following API keys and database setup:
 
 ## How to get Started?
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd awesome-llm-apps/rag_tutorials/hybrid_search_rag
-   ```
 
-2. **Install Dependencies**:
+ **Install Dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. **Install spaCy Model**:
+**Install spaCy Model**:
    ```bash
    pip install https://github.com/explosion/spacy-models/releases/download/xx_sent_ud_sm-3.7.0/xx_sent_ud_sm-3.7.0-py3-none-any.whl
    ```
 
-4. **Run the Application**:
+ **Run the Application**:
    ```bash
    streamlit run main.py
    ```

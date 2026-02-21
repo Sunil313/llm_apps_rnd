@@ -135,8 +135,3 @@ const [rows] = await connection.execute(
    - Validation provides additional layer
    - Whitelist allowed characters/patterns
 
-## References
-
-- [OWASP SQL Injection](https://owasp.org/www-community/attacks/SQL_Injection)
-- [CWE-89: SQL Injection](https://cwe.mitre.org/data/definitions/89.html)
-- [SQLAlchemy SQL Injection Prevention](https://docs.sqlalchemy.org/en/14/core/tutorial.html#using-textual-sql)

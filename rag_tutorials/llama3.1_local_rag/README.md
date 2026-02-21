@@ -9,18 +9,13 @@ Streamlit app that allows you to chat with any webpage using local Llama-3.1 and
 
 ### How to get Started?
 
-1. Clone the GitHub repository
 
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd awesome-llm-apps/rag_tutorials/llama3.1_local_rag
-```
-2. Install the required dependencies:
+ Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
-3. Run the Streamlit App
+ Run the Streamlit App
 ```bash
 streamlit run llama3.1_local_rag.py
 ```

@@ -36,18 +36,14 @@ The Multi-MCP Intelligent Assistant is a powerful productivity tool that integra
 
 Follow these steps to set up and run the application:
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd awesome-llm-apps/mcp_ai_agents/multi_mcp_agent
-   ```
 
-2. **Install the dependencies**:
+
+ **Install the dependencies**:
     ```bash
     pip install -r requirements.txt
     ```
 
-3. **Verify Node.js installation** (required for MCP servers):
+**Verify Node.js installation** (required for MCP servers):
     ```bash
     node --version
     npm --version
@@ -55,7 +51,7 @@ Follow these steps to set up and run the application:
     ```
     If Node.js is not installed, download it from [nodejs.org](https://nodejs.org/)
 
-4. **Set up your API keys**:
+ **Set up your API keys**:
     Create a `.env` file in the project directory with the following variables:
     ```env
     OPENAI_API_KEY=your-openai-api-key
@@ -68,12 +64,12 @@ Follow these steps to set up and run the application:
     - Get a Perplexity API key from: https://www.perplexity.ai/
     - Configure OpenAI MCP Headers according to your setup requirements
 
-5. **Run the Multi-MCP Agent**:
+ **Run the Multi-MCP Agent**:
     ```bash
     python multi_mcp_agent.py
     ```
 
-6. **Start Interacting**:
+ **Start Interacting**:
     - The assistant will validate your environment variables
     - Generate unique user and session IDs
     - Initialize connections to all MCP servers

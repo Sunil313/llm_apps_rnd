@@ -142,8 +142,3 @@ def get_data(id):
 def get_user_by_id(user_id: int) -> User:
     return users_cache[user_id]
 ```
-
-## References
-
-- [PEP 8 - Python Naming Conventions](https://peps.python.org/pep-0008/#naming-conventions)
-- [Clean Code by Robert Martin](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882)

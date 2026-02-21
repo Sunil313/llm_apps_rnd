@@ -20,13 +20,9 @@ This is a Streamlit-based application that allows users to generate music using 
 2. **Python 3.8+**: Ensure you have Python 3.8 or higher installed.
 
 ### Installation
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps
-   cd starter_ai_agents/ai_models_lab_music_generator_agent
-   ```
 
-2. Install the required Python packages:
+
+ Install the required Python packages:
    ```bash
    pip install -r requirements.txt
    ```

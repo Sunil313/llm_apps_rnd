@@ -46,7 +46,3 @@ streamlit run app.py
 
 These are optional and not required to run this example.
 
-## Notes
-
-- Default model used is `gpt-5-nano`. You can change it in the sidebar before running a query.
-- Web fallback uses the SearxNG public instance at `https://searxng.site/search`. This instance may be rate-limited.

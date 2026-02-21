@@ -140,12 +140,6 @@ python headroom_demo.py
 - **Parse failures are no-ops** - malformed content passes through unchanged
 - **Compression is reversible** - LLM retrieves original via CCR
 
-## 🔗 Resources
-
-- **GitHub**: https://github.com/chopratejas/headroom
-- **PyPI**: https://pypi.org/project/headroom-ai/
-- **Documentation**: https://github.com/chopratejas/headroom/tree/main/docs
-- **Demo Video**: https://github.com/chopratejas/headroom/releases
 
 ## 🔌 Provider Support
 
@@ -165,10 +159,3 @@ Contributions are welcome! Feel free to:
 - Add benchmarks
 - Improve documentation
 
-## 📄 License
-
-Apache License 2.0 - see [LICENSE](https://github.com/chopratejas/headroom/blob/main/LICENSE).
-
-## 🙏 Credits
-
-Built by [Tejas Chopra](https://github.com/chopratejas) for the AI developer community.

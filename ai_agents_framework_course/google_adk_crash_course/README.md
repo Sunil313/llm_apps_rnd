@@ -2,8 +2,6 @@
 
 A comprehensive tutorial series for learning Google's Agent Development Kit (ADK) from basics to advanced concepts. This crash course is designed to take you from zero to hero in building AI agents with Google ADK.
 
-> **📌 Note: This course has been updated for the new Gemini 3 Flash model!**  
-> All tutorials in this course use the **Gemini 3 Flash** model (e.g., `gemini-3-flash-preview`). 
 
 ## 📚 What is Google ADK?
 
@@ -106,11 +104,3 @@ Each tutorial includes:
 - [Google AI Studio](https://aistudio.google.com/)
 - [Gemini API Reference](https://ai.google.dev/docs)
 - [Pydantic Documentation](https://docs.pydantic.dev/)
-
-## 🤝 Contributing
-
-Feel free to contribute improvements, bug fixes, or additional tutorials. Each tutorial should:
-- Be self-contained and runnable
-- Include clear documentation
-- Follow the established structure
-- Use minimal, understandable code

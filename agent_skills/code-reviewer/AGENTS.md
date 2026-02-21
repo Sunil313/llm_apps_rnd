@@ -210,9 +210,9 @@ def get_user(id: int) -> Optional[Dict[str, Any]]:
 
 ---
 
-## Quick Reference
 
-### Review Checklist
+
+## Review Checklist
 
 **Security (CRITICAL - review first)**
 - [ ] No SQL injection vulnerabilities
@@ -283,10 +283,3 @@ When performing reviews, structure as:
 **Recommendation:** Address CRITICAL and HIGH issues before merging.
 ```
 
----
-
-## References
-
-- Individual rule files in `rules/` directory
-- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-- [Clean Code by Robert Martin](https://www.oreilly.com/library/view/clean-code-a/9780136083238/)

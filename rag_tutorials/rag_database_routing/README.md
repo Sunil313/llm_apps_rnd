@@ -1,7 +1,5 @@
 # 📠 RAG Agent with Database Routing
 
-### 🎓 FREE Step-by-Step Tutorial 
-**👉 [Click here to follow our complete step-by-step tutorial](https://www.theunwindai.com/p/build-a-rag-agent-with-database-routing) and learn how to build this from scratch with detailed code walkthroughs, explanations, and best practices.**
 
 A Streamlit application that demonstrates an advanced implementation of RAG Agent with intelligent query routing. The system combines multiple specialized databases with smart fallback mechanisms to ensure reliable and accurate responses to user queries.
 
@@ -17,25 +15,20 @@ A Streamlit application that demonstrates an advanced implementation of RAG Agen
 
 ## How to Run?
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd rag_tutorials/rag_database_routing
-   ```
 
-2. **Install Dependencies**:
+**Install Dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. **Run the Application**:
+ **Run the Application**:
    ```bash
    streamlit run rag_database_routing.py
    ```
 
-4. **Get OpenAI API Key**: Obtain an OpenAI API key and set it in the application. This is required for initializing the language models used in the application.
+ **Get OpenAI API Key**: Obtain an OpenAI API key and set it in the application. This is required for initializing the language models used in the application.
 
-5. **Setup Qdrant Cloud** 
+ **Setup Qdrant Cloud** 
 - Visit [Qdrant Cloud](https://cloud.qdrant.io/)
 - Create an account or sign in
 - Create a new cluster
@@ -43,9 +36,9 @@ A Streamlit application that demonstrates an advanced implementation of RAG Agen
    - Qdrant API Key: Found in API Keys section
    - Qdrant URL: Your cluster URL (format: https://xxx-xxx.aws.cloud.qdrant.io)
 
-5. **Upload Documents**: Use the document upload section to add PDF documents to the desired database.
+**Upload Documents**: Use the document upload section to add PDF documents to the desired database.
 
-6. **Ask Questions**: Enter your questions in the query section. The application will route your question to the appropriate database and provide an answer.
+ **Ask Questions**: Enter your questions in the query section. The application will route your question to the appropriate database and provide an answer.
 
 ## Technologies Used
 

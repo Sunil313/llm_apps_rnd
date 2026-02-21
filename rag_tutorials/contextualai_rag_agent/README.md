@@ -25,18 +25,12 @@ A Streamlit app that integrates Contextual AI's managed RAG platform. Create a d
 
 ## How to Run
 
-1. Clone the repository and navigate to the app folder:
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd awesome-llm-apps/rag_tutorials/contextualai_rag_agent
-```
-
-2. Create and activate a virtual environment.
-3. Install dependencies:
+ Create and activate a virtual environment.
+ Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
-4. Launch the app:
+ Launch the app:
 ```bash
 streamlit run contextualai_rag_agent.py
 ```

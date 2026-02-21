@@ -1,7 +1,5 @@
 ## 🔥 Agentic RAG with EmbeddingGemma
 
-### 🎓 FREE Step-by-Step Tutorial 
-**👉 [Click here to follow our complete step-by-step tutorial](https://www.theunwindai.com/p/build-a-local-agentic-rag-app-with-google-embeddinggemma) and learn how to build this from scratch with detailed code walkthroughs, explanations, and best practices.**
 
 This Streamlit app demonstrates an agentic Retrieval-Augmented Generation (RAG) Agent using Google's EmbeddingGemma for embeddings and Llama 3.2 as the language model, all running locally via Ollama.
 
@@ -15,28 +13,24 @@ This Streamlit app demonstrates an agentic Retrieval-Augmented Generation (RAG) 
 
 ### How to Get Started?
 
-1. Clone the GitHub repository
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd awesome-llm-apps/rag_tutorials/agentic_rag_embedding_gemma
-```
 
-2. Install the required dependencies:
+
+ Install the required dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Ensure Ollama is installed and running with the required models:
+Ensure Ollama is installed and running with the required models:
    - Pull the models: `ollama pull embeddinggemma:latest` and `ollama pull llama3.2:latest`
    - Start Ollama server if not running
 
-4. Run the Streamlit app:
+ Run the Streamlit app:
 ```bash
 streamlit run agentic_rag_embeddinggemma.py
 ```
    (Note: The app file is in the root directory)
 
-5. Open your web browser to the URL provided (usually http://localhost:8501) to interact with the RAG agent.
+Open your web browser to the URL provided (usually http://localhost:8501) to interact with the RAG agent.
 
 ### How It Works?
 

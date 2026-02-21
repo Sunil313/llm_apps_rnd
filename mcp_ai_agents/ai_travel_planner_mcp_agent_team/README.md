@@ -53,31 +53,26 @@ A sophisticated Streamlit-based AI travel planning application that creates extr
 
 ### Installation
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd awesome-llm-apps/mcp_ai_agents/ai_travel_planner_mcp_agent_team
-   ```
 
-2. Install the required Python packages:
+ Install the required Python packages:
    ```bash
    pip install -r requirements.txt
    ```
 
 ### Running the App
 
-1. Start the Streamlit app:
+ Start the Streamlit app:
    ```bash
    streamlit run app.py
    ```
 
-2. In the app interface:
+ In the app interface:
    - Enter your **OpenAI API key** in the sidebar
    - Enter your **Google Maps API key** in the sidebar
    - Specify your destination, trip duration, budget, and preferences
    - Click "🎯 Generate Itinerary" to create your detailed travel plan
 
-3. **Optional**: Download your itinerary as a calendar file (.ics) for import into Google Calendar, Apple Calendar, or Outlook
+ **Optional**: Download your itinerary as a calendar file (.ics) for import into Google Calendar, Apple Calendar, or Outlook
 
 ## Troubleshooting
 

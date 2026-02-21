@@ -15,20 +15,15 @@ A multi-agent research application built with OpenAI's Agents SDK and Streamlit.
 
 ### How to get Started?
 
-1. Clone the GitHub repository
-```bash
-git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-cd awesome-llm-apps/ai_agent_tutorials/openai_researcher_agent
-```
 
-2. Install the required dependencies:
+ Install the required dependencies:
 
 ```bash
 cd awesome-llm-apps/ai_agent_tutorials/openai_researcher_agent
 pip install -r requirements.txt
 ```
 
-3. Get your OpenAI API Key
+ Get your OpenAI API Key
 
 - - Sign up for an [OpenAI account](https://platform.openai.com/) and obtain your API key.
 - Set your OPENAI_API_KEY environment variable.
@@ -36,7 +31,7 @@ pip install -r requirements.txt
 export OPENAI_API_KEY='your-api-key-here'
 ```
 
-4. Run the team of AI Agents
+ Run the team of AI Agents
 ```bash
 streamlit run openai_researcher_agent.py
 ```
