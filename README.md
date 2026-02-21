@@ -155,14 +155,6 @@
 *   [🧠 Multi-LLM Application with Shared Memory](advanced_llm_apps/llm_apps_with_memory_tutorials/multi_llm_memory/)
 
 
-### 💬 Chat with X Tutorials
-
-*   [💬 Chat with GitHub (GPT & Llama3)](advanced_llm_apps/chat_with_X_tutorials/chat_with_github/)
-*   [📨 Chat with Gmail](advanced_llm_apps/chat_with_X_tutorials/chat_with_gmail/)
-*   [📄 Chat with PDF (GPT & Llama3)](advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/)
-*   [📚 Chat with Research Papers (ArXiv) (GPT & Llama3)](advanced_llm_apps/chat_with_X_tutorials/chat_with_research_papers/)
-*   [📝 Chat with Substack](advanced_llm_apps/chat_with_X_tutorials/chat_with_substack/)
-*   [📽️ Chat with YouTube Videos](advanced_llm_apps/chat_with_X_tutorials/chat_with_youtube_videos/)
 
 ### 🎯 LLM Optimization Tools
 
@@ -190,32 +182,3 @@
   - Memory; callbacks; evaluation
   - Multi‑agent patterns; agent handoffs
   - Swarm orchestration; routing logic
-
-## 🚀 Getting Started
-
-1. **Clone the repository** 
-
-    ```bash 
-    git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git 
-    ```
-
-2. **Navigate to the desired project directory**
-
-    ```bash 
-    cd awesome-llm-apps/starter_ai_agents/ai_travel_agent
-    ```
-
-3. **Install the required dependencies**
-
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-4. **Follow the project-specific instructions** in each project's `README.md` file to set up and run the app.
-
-
-### <img src="https://cdn.simpleicons.org/github"  alt="github logo" width="25" height="20"> Thank You, Community, for the Support! 🙏
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Shubhamsaboo/awesome-llm-apps&type=Date)](https://star-history.com/#Shubhamsaboo/awesome-llm-apps&Date)
-
-🌟 **Don’t miss out on future updates! Star the repo now and be the first to know about new and exciting LLM apps with RAG and AI Agents.**
